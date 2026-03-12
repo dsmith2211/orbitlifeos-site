@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Orbit — Life OS | Support</title>
+<style>
+  :root { --bg: #0A0E1A; --surface: #111827; --border: #1A2035; --primary: #6C8EFF; --text: #F0F0F5; --muted: #888899; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; background: var(--bg); color: var(--text); line-height: 1.7; padding: 40px 20px; }
+  .container { max-width: 720px; margin: 0 auto; }
+  h1 { font-size: 28px; margin-bottom: 8px; }
+  .subtitle { color: var(--muted); font-size: 14px; margin-bottom: 40px; }
+  h2 { font-size: 20px; margin-top: 36px; margin-bottom: 12px; color: var(--primary); }
+  p { margin-bottom: 16px; color: #CCC; }
+  .card { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 20px; margin: 16px 0; }
+  .card h3 { font-size: 16px; margin-bottom: 8px; }
+  .card p:last-child { margin-bottom: 0; }
+  a { color: var(--primary); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  .faq-q { font-weight: 600; color: var(--text); margin-bottom: 4px; }
+  .faq-a { color: #AAA; margin-bottom: 20px; }
+  .contact-card { background: linear-gradient(135deg, rgba(108,142,255,0.1), rgba(74,106,224,0.05)); border: 1px solid rgba(108,142,255,0.2); border-radius: 12px; padding: 24px; margin: 24px 0; text-align: center; }
+  .contact-card h3 { color: var(--primary); margin-bottom: 12px; }
+  footer { margin-top: 60px; padding-top: 20px; border-top: 1px solid var(--border); color: var(--muted); font-size: 13px; }
+</style>
+</head>
+<body>
+<div class="container">
+
+<h1>Support</h1>
+<p class="subtitle">Orbit — Life OS &nbsp;|&nbsp; Help &amp; FAQ</p>
+
+<h2>Getting Started</h2>
+
+<div class="card">
+  <h3>1. Set Up AI (Optional)</h3>
+  <p>Go to Settings → AI Provider, select your provider (Anthropic, OpenAI, or Google), enter your API key, and test the connection. AI powers the smart intake feature — classifying your entries and suggesting connections automatically.</p>
+</div>
+
+<div class="card">
+  <h3>2. Add Your First Node</h3>
+  <p>Tap "Add to Orbit" on the home screen. Describe anything — a subscription, a property, a health goal, a financial commitment. With AI enabled, Orbit classifies it automatically. Without AI, you'll fill in the fields manually.</p>
+</div>
+
+<div class="card">
+  <h3>3. Explore the Graph</h3>
+  <p>The Graph tab shows all your nodes organized by life domain. Tap any domain to filter, or use search to find specific items. Each node can connect to others — showing how your life's parts depend on each other.</p>
+</div>
+
+<h2>Frequently Asked Questions</h2>
+
+<p class="faq-q">Where is my data stored?</p>
+<p class="faq-a">Everything is stored locally on your device in an encrypted SQLite database. Nothing leaves your phone unless you use the optional AI feature, which sends text directly to your chosen AI provider.</p>
+
+<p class="faq-q">Do I need an AI API key?</p>
+<p class="faq-a">No. AI features are optional. You can create, edit, and manage all nodes manually. The AI intake feature just makes it faster by auto-classifying your entries.</p>
+
+<p class="faq-q">Which AI providers are supported?</p>
+<p class="faq-a">Anthropic (Claude), OpenAI (GPT-4), and Google (Gemini). You bring your own API key — Orbit doesn't include any AI credits or subscriptions.</p>
+
+<p class="faq-q">How do I get an AI API key?</p>
+<p class="faq-a">Visit your provider's developer console: console.anthropic.com, platform.openai.com, or aistudio.google.com. Create an account, generate an API key, and paste it into Orbit's settings.</p>
+
+<p class="faq-q">What happens if I delete the app?</p>
+<p class="faq-a">All data is permanently deleted. There is no cloud backup in the current version. A future update will add optional cloud sync to your own storage account.</p>
+
+<p class="faq-q">Is my API key safe?</p>
+<p class="faq-a">Your API key is stored in iOS Keychain via expo-secure-store — the same secure enclave that protects your passwords and biometric data. It never leaves your device except when making AI API calls.</p>
+
+<p class="faq-q">Can I use Orbit on multiple devices?</p>
+<p class="faq-a">Currently, Orbit is single-device. Cloud sync across devices is planned for a future update.</p>
+
+<div class="contact-card">
+  <h3>Need Help?</h3>
+  <p>Email us at <a href="mailto:support@orbitlifeos.com">support@orbitlifeos.com</a></p>
+  <p style="color:var(--muted);font-size:13px;margin-bottom:0">We typically respond within 24 hours</p>
+</div>
+
+<footer>
+  <p>&copy; 2026 Orbit Life OS. All rights reserved. &nbsp;|&nbsp; <a href="privacy.html">Privacy Policy</a></p>
+</footer>
+
+</div>
+</body>
+</html>
