@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Orbit - Life OS | Privacy Policy</title>
+<style>
+  :root { --bg: #0A0E1A; --surface: #111827; --border: #1A2035; --primary: #6C8EFF; --text: #F0F0F5; --muted: #888899; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; background: var(--bg); color: var(--text); line-height: 1.7; padding: 40px 20px; }
+  .container { max-width: 720px; margin: 0 auto; }
+  h1 { font-size: 28px; margin-bottom: 8px; }
+  .subtitle { color: var(--muted); font-size: 14px; margin-bottom: 40px; }
+  h2 { font-size: 20px; margin-top: 36px; margin-bottom: 12px; color: var(--primary); }
+  p { margin-bottom: 16px; color: #CCC; }
+  ul { margin: 0 0 16px 24px; color: #CCC; }
+  li { margin-bottom: 8px; }
+  .card { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 20px; margin: 20px 0; }
+  .card h3 { font-size: 16px; margin-bottom: 8px; }
+  .highlight { color: var(--primary); font-weight: 600; }
+  a { color: var(--primary); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  footer { margin-top: 60px; padding-top: 20px; border-top: 1px solid var(--border); color: var(--muted); font-size: 13px; }
+</style>
+</head>
+<body>
+<div class="container">
+<h1>Privacy Policy</h1>
+<p class="subtitle">Orbit - Life OS | Effective: March 7, 2026 | Last updated: March 7, 2026</p>
+<div class="card">
+  <h3>The short version</h3>
+  <p style="margin-bottom:0">Orbit stores <span class="highlight">all your data locally on your device</span>. We don't collect it, we don't see it, we don't sell it. You bring your own AI API key. We have no servers, no analytics, no tracking.</p>
+</div>
+<h2>1. Information We Collect</h2>
+<p><strong>We collect nothing.</strong> Orbit is a fully local application. All data you create - nodes, edges, financial records, health notes, goals, and metadata - is stored in a SQLite database on your device. No data is transmitted to Orbit's developers or any third-party analytics service.</p>
+<h2>2. AI Provider Integration</h2>
+<p>Orbit supports optional integration with third-party AI providers (Anthropic, OpenAI, Google). When you use AI features:</p>
+<ul>
+  <li>You provide your own API key, which is stored in your device's secure keychain (iOS Keychain via expo-secure-store)</li>
+  <li>Text you submit for AI analysis is sent directly from your device to the AI provider you selected</li>
+  <li>Orbit does not proxy, store, or log any AI requests or responses</li>
+  <li>Your usage of AI providers is governed by their respective privacy policies: <a href="https://www.anthropic.com/privacy">Anthropic</a>, <a href="https://openai.com/privacy">OpenAI</a>, <a href="https://policies.google.com/privacy">Google</a></li>
+</ul>
+<h2>3. Data Storage</h2>
+<p>All data resides on your device in a local SQLite database. Orbit does not use cloud storage, remote databases, or server-side processing. If you delete the app, all data is permanently removed.</p>
+<h2>4. Data Sharing</h2>
+<p>Orbit does not share your data with anyone. There are no analytics SDKs, no crash reporting services, no advertising frameworks, and no server-side components.</p>
+<h2>5. Cloud Sync (Future Feature)</h2>
+<p>A future version of Orbit may offer optional cloud sync. If implemented, cloud sync will use your own cloud storage account (iCloud, Google Drive, or similar) with end-to-end encryption. You will always have full control over whether sync is enabled. This privacy policy will be updated before any cloud features are released.</p>
+<h2>6. Family Sharing (Future Feature)</h2>
+<p>A future version may offer family sharing of selected nodes. Shared data will be transmitted only between family members you explicitly authorize, using end-to-end encryption. No shared data will be accessible to Orbit's developers.</p>
+<h2>7. Biometric Authentication</h2>
+<p>Orbit may use Face ID or Touch ID to protect access to the app. Biometric data is handled entirely by iOS and never leaves your device. Orbit does not access, store, or transmit biometric data.</p>
+<h2>8. Children's Privacy</h2>
+<p>Orbit is not directed at children under 13. We do not knowingly collect information from children under 13.</p>
+<h2>9. Changes to This Policy</h2>
+<p>If we change this privacy policy, we will update the "Last updated" date above. Significant changes will be communicated through the app's update notes.</p>
+<h2>10. Contact</h2>
+<p>For questions about this privacy policy, contact:</p>
+<p>Email: <a href="mailto:privacy@orbitlifeos.com">privacy@orbitlifeos.com</a><br>Developer: Dave Smith</p>
+<footer>
+  <p>&copy; 2026 Orbit Life OS. All rights reserved.</p>
+</footer>
+</div>
+</body>
+</html>
